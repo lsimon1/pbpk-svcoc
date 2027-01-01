@@ -1,0 +1,5 @@
+numpy
+scipy
+ipywidgets>=8.0
+voila
+matplotlib

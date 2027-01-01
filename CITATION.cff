@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite both the software
+  and the source publication below.
+title: PPE SVOC Transdermal PBPK App
+authors:
+  - family-names: Simon
+    given-names: Laurent
+version: 1.0.0
+date-released: "2027-01-01"
+license: MIT
+repository-code: "https://github.com/lsimon1/pbpk-svcoc"
+keywords:
+  - PBPK
+  - SVOC
+  - PPE
+  - dermal uptake
+  - toxicokinetics
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Simon
+      given-names: Laurent
+    - family-names: Biswas
+      given-names: A.
+  title: >-
+    A physiologically based pharmacokinetic model for the transdermal uptake
+    of semivolatile organic compounds from the atmosphere and through clothing
+  journal: Journal of Occupational & Environmental Hygiene
+  year: 2024
+  doi: "10.1080/15459624.2024.2398024"

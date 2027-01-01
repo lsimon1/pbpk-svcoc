@@ -1,0 +1,97 @@
+{
+  "_comment": "PPE material library. All parameters in SI-consistent units (dm, hr, mg, L). Sources in each entry.",
+  "cotton": {
+    "label": "Cotton (standard woven)",
+    "porosity": 0.6,
+    "hcl_dm": 0.01,
+    "kclg_override": null,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "Porosity: typical woven cotton 50-70%; Kclg from Chiou-Kile logKcell=logKow-2.6 correlation. Used in Simon & Biswas (2024) validation."
+  },
+  "activated_carbon": {
+    "label": "Activated Carbon Cloth (ACC)",
+    "porosity": 0.55,
+    "hcl_dm": 0.008,
+    "kclg_override": null,
+    "has_adsorbent": true,
+    "qmax_mgL": 3.55,
+    "kL_Lmg": 46.67,
+    "source": "qmax computed per-compound via Gurvich rule (W0 x liquid density). W0_cm3g and ac_loading_gL are representative ACC values - replace with your fabric's measured numbers. kL and qmax_mgL fallback: Popescu et al. (2013) six-VOC mean.",
+    "W0_cm3g": 0.4,
+    "ac_loading_gL": 150.0
+  },
+  "nylon": {
+    "label": "Nylon (polyamide fabric)",
+    "porosity": 0.45,
+    "hcl_dm": 0.008,
+    "kclg_override": null,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "Porosity: typical nylon 40-50%. Kclg: no specific correlation \u2014 uses cellulose default as conservative estimate."
+  },
+  "polyester": {
+    "label": "Polyester (PET fabric)",
+    "porosity": 0.5,
+    "hcl_dm": 0.008,
+    "kclg_override": null,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "Porosity: typical polyester 45-55%. Kclg uses cellulose default; polyester has slightly higher affinity for lipophilics than cotton."
+  },
+  "tyvek": {
+    "label": "Tyvek (flash-spun HDPE, impermeable)",
+    "porosity": 0.05,
+    "hcl_dm": 0.005,
+    "kclg_override": 100000000.0,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "Tyvek is near-impermeable to vapors: very high Kclg (strong retention) and low porosity. Dcl\u22480 effectively blocks transport."
+  },
+  "cotton_poly": {
+    "label": "Cotton/Polyester 65/35 blend",
+    "porosity": 0.55,
+    "hcl_dm": 0.01,
+    "kclg_override": null,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "Most common workwear fabric. Porosity: intermediate between cotton (0.60) and polyester (0.50). Kclg uses cellulose correlation (logKow-2.6) \u2014 conservative: polyester affinity is ~5x higher for SVOCs (logKpet-w \u2248 logKow-1.5), so actual protection is likely higher than modelled."
+  },
+  "pp_nonwoven": {
+    "label": "Polypropylene non-woven (disposable coverall)",
+    "porosity": 0.85,
+    "hcl_dm": 0.004,
+    "kclg_override": null,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "Spunbond PP disposable coveralls (e.g. Kleenguard A10). High porosity (~80-90%) and thin (~0.3-0.5 mm) give low resistance to vapour diffusion. Kclg: no PP-specific correlation; cellulose used as approximation \u2014 PP affinity for lipophilics is likely higher, so model is conservative."
+  },
+  "nomex": {
+    "label": "Nomex FR aramid (flame-resistant coverall)",
+    "porosity": 0.52,
+    "hcl_dm": 0.015,
+    "kclg_override": null,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "Meta-aramid woven fabric (Nomex III / IIIA). Porosity similar to cotton; FR coveralls are typically thicker (1.0-2.0 mm). No published Kmat-w correlation for aramid \u2014 cellulose correlation used as approximation. Use kclg_override if measured Kmat-air data are available."
+  },
+  "custom": {
+    "label": "Custom material (user-defined)",
+    "porosity": 0.6,
+    "hcl_dm": 0.01,
+    "kclg_override": null,
+    "has_adsorbent": false,
+    "qmax_mgL": 0.0,
+    "kL_Lmg": 0.0,
+    "source": "User-specified values. Set has_adsorbent=true with W0_cm3g and ac_loading_gL to compute a compound-specific qmax via the Gurvich rule.",
+    "W0_cm3g": 0.0,
+    "ac_loading_gL": 0.0
+  }
+}
