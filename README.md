@@ -57,6 +57,11 @@ stop the app.
   published clothed configuration.
 - **Clothing diffusion.** An alternative air-side effective diffusivity
   correlation (WebMath form) can be toggled in the advanced section.
+- **Cardiac output.** The model assumes an elevated (working) cardiac output of
+  Qcc = 9 L/hr/kg (Qc = 630 L/hr at 70 kg), the value used in the source
+  publication, rather than a resting cardiac output. This assumption affects
+  absolute venous concentrations but has little effect on the reported PPE
+  reduction percentages.
 
 ## Data and credits
 
